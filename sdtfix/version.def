@@ -1,0 +1,20 @@
+; SPDX-License-Identifier: LGPL-2.1-or-later
+; Copyright (C) 2026 the SonicDreamTeam-PS5 contributors
+LIBRARY version.dll
+EXPORTS
+    GetFileVersionInfoA = kernelbase.GetFileVersionInfoA
+    GetFileVersionInfoExA = kernelbase.GetFileVersionInfoExA
+    GetFileVersionInfoExW = kernelbase.GetFileVersionInfoExW
+    GetFileVersionInfoSizeA = kernelbase.GetFileVersionInfoSizeA
+    GetFileVersionInfoSizeExA = kernelbase.GetFileVersionInfoSizeExA
+    GetFileVersionInfoSizeExW = kernelbase.GetFileVersionInfoSizeExW
+    GetFileVersionInfoSizeW = kernelbase.GetFileVersionInfoSizeW
+    GetFileVersionInfoW = kernelbase.GetFileVersionInfoW
+    VerFindFileA = kernelbase.VerFindFileA
+    VerFindFileW = kernelbase.VerFindFileW
+    VerInstallFileA
+    VerInstallFileW
+    VerLanguageNameA = kernelbase.VerLanguageNameA
+    VerLanguageNameW = kernelbase.VerLanguageNameW
+    VerQueryValueA = kernelbase.VerQueryValueA
+    VerQueryValueW = kernelbase.VerQueryValueW

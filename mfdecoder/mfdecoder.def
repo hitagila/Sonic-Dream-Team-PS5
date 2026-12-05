@@ -1,0 +1,6 @@
+; SPDX-License-Identifier: LGPL-2.1-or-later
+; Copyright (C) 2026 the SonicDreamTeam-PS5 contributors
+LIBRARY mfdecoder.dll
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE

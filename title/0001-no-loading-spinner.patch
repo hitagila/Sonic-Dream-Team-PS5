@@ -1,0 +1,12 @@
+diff --git a/native/wine64_main.c b/native/wine64_main.c
+index 55a1a8a..72e206d 100644
+--- a/native/wine64_main.c
++++ b/native/wine64_main.c
+@@ -518,6 +518,7 @@ static void loading_done(Loading *loading, const char *by)
+ static const PwPresentFrame *loading_frame(Loading *loading, uint64_t now, uint64_t started,
+                                            PwPresentFrame *frame)
+ {
++    return NULL;   /* Sonic Dream Team build: no loading spinner, black until the game draws */
+     if (loading->content || now - started < PW_WINE64_SPINNER_DELAY_MS * 1000000ull ||
+         now < loading->next_ns)
+         return NULL;
