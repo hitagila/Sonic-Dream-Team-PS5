@@ -20,7 +20,6 @@ exactly as they are, nothing needs patching or converting.
 | **sdtfix** (`version.dll`) | Crash fix. Project Dream's `GameAssembly.dll` loads code with its own loader, which breaks on the PS5's 16 KB memory pages. When the DLL loads, sdtfix changes 2 bytes **in memory** so the loader maps those pages read-write. It checks the surrounding bytes first and leaves any other file alone. The file on disk never changes. |
 | **mfdecoder** (`mfdecoder.dll`) | Movie decoder. prospero-win's Wine can't decode H.264, so the splash and the opening movie would not play. mfdecoder is a Media Foundation media source that decodes them with FFmpeg (H.264, HEVC, AAC). |
 | Wine prefix | A trimmed 64-bit prefix (78 MB): the Wine DLLs the game uses, DXVK 2.6.2 for Direct3D 11, and both DLLs above, registered. |
-| 64-bit only | prospero-win's 32-bit Wine (`win/wine/lib/wine/i386-windows`, 181 MB) is left out: the game is 64-bit and never uses it. See [Antivirus warnings](#antivirus-warnings-false-positives). |
 | Profile | `-force-d3d11`, 2560×1440 full screen, XInput controller, `version=n,b` so the crash fix loads. |
 
 ## Repository layout
