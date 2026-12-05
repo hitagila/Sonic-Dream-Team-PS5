@@ -4,9 +4,9 @@ A home-screen app for jailbroken PS5 consoles that runs **Project Dream**, the W
 Sonic Dream Team made by [BeatzYT3](https://x.com/BeatzYT3), through [prospero-win](https://github.com/mpereiraesaa/prospero-win) v0.3.0
 (Wine for the PS5). It has its own tile, title ID **PPSA99977**, and goes straight into the game.
 
-**No game files are included.** You need your own copy of the Project Dream PC files from
-its author, [BeatzYT3](https://x.com/BeatzYT3). Use them
-exactly as they are: nothing needs patching or converting.
+**No game files are included.** You need your own copy of the Project Dream PC files built from
+the original project. Use them
+exactly as they are, nothing needs patching or converting.
 
 > **Note:** the game starts at a **0.5 resolution scale** by default, which looks blurry.
 > Change it in the game's **graphics settings** after the first start.
