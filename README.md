@@ -194,18 +194,6 @@ The built app is offered together with its source:
   the prospero-win v0.3.0 and DXVK 2.6.2 releases; `SOURCES.txt` names each repository and
   revision.
 
-### Not included, and not covered by these licences
-
-- **The game.** Sonic Dream Team, its code and its data belong to SEGA. Project Dream, the
-  Windows build, is the work of [BeatzYT3](https://x.com/BeatzYT3); its files are covered by its author's terms. This project ships none of them, and the crash fix changes
-  `GameAssembly.dll` only in memory on your console.
-- **The tile art** (`title/icon0.png`, `title/pic0.png`, and `icon0.png`/`pic0.dds` in the
-  app) is SEGA artwork, used for the home-screen tile only. It is not covered by the LGPL or
-  any licence above. You can swap it for your own: `icon0.png` is 512×512, and
-  `python3 title/make_bc7_dds.py image.png pic0.dds` makes the background.
-- "Sonic", "Sonic Dream Team" and "SEGA" are trademarks of SEGA. This is an unofficial fan
-  project, not affiliated with or endorsed by SEGA, Apple, Sony or the Project Dream authors.
-
 ## Credits
 
 - **Project Dream**, the Windows build of Sonic Dream Team that this app runs: [BeatzYT3](https://x.com/BeatzYT3). All
