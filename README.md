@@ -78,8 +78,7 @@ Also leave out anything else that isn't the game itself: other mods, `.bak` file
 ### Antivirus warnings (false positives)
 
 Windows Defender may report some of the app's Wine files as **`Trojan:Win32/SuspExecRep.A!cl`**
-(seen on files such as `win/wine/lib/wine/x86_64-windows/devenum.dll` and, in prospero-win's
-32-bit Wine, `dpnhpast.dll`), and quarantine them while you unpack or copy the release.
+(seen on files such as `win/wine/lib/wine/x86_64-windows/devenum.dll` and quarantine them while you unpack or copy the release.
 
 This is a false positive:
 
@@ -91,23 +90,8 @@ This is a false positive:
   but no Microsoft signature, which those heuristics often treat as suspicious.
 - They are Windows DLLs that only run inside Wine on the PS5. Nothing in the folder runs on your PC.
 
-**Don't delete the flagged files.** The 64-bit ones are part of the Wine that runs the game,
-so a missing file can break the app. (The 32-bit Wine folder, `i386-windows`, was left out of
-this release for that reason and because the game is 64-bit.) Instead:
-
-1. Add an exclusion for the folder you unpack to, in Windows Security → Virus & threat
-   protection → Manage settings → Exclusions, or in an administrator PowerShell:
-
-   ```powershell
-   Add-MpPreference -ExclusionPath "D:\SonicDreamTeam-PS5\PPSA99977"
-   ```
-
-2. Restore anything already quarantined (Windows Security → Protection history → Restore), or
-   unpack the release again after adding the exclusion.
-3. Optionally, report the false positive to Microsoft at
-   <https://www.microsoft.com/wdsi/filesubmission>.
-
-Remove the exclusion once the folder is on your console if you like.
+The 64-bit ones are part of the Wine that runs the game,
+so a missing file can break the app.
 
 ### Settings
 
